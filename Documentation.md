@@ -45,3 +45,11 @@ OFFICER_INSIGNIA = 3
 MEDAL_HONOR = 4
 ```
 These are the default medals, note how I order them sequentially, this is also useful for priority medals and the `id` attribute!
+
+# Utils
+
+The way to open the gMedal player editor is a console command, this is the command:
+`gmedal_editor` 
+
+> [!WARNING]
+> We need to make a `CanGive()` attribute so that there are custom checks in RP gamemodes! (*cough* PR *cough*)
