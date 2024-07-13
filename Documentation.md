@@ -14,4 +14,4 @@ here is an example medal:
         priority = 3,
         material = Material("allied-star.png"),
         editorMat = "allied-star.png"
-    },`
+    },
