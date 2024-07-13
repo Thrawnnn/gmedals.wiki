@@ -1,6 +1,7 @@
 Basic configuration can be found in the `sh_gmedals.lua` file
 
-`gMedals.FallBackImage = "achievement.png"
+`
+gMedals.FallBackImage = "achievement.png"
 
 gMedals.Config = {
     [CADET_INSIGNIA] = {
