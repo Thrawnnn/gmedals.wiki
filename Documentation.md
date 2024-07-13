@@ -72,7 +72,7 @@ After that you can choose which medal you want to give by using the side bar to 
 and voila, you should have either removed or given a medal to the selected player!
 
 > [!NOTE]
-> The `target` is set to `nil` after doing a action, it will say your target is the same but you will need to click on their name again if you wish to perform another action on that player!
+> The `target` is set to `nil` after doing a action, it will say your target is the same but you will need to click on their name again if you wish to perform another action on that player! >> FIXED
 
 > [!WARNING]
 > We need to make a `CanGive()` attribute so that there are custom checks in RP gamemodes! (*cough* PR *cough*)
