@@ -6,7 +6,8 @@
 You can configure new medal types in the `gMedals.Config` table found on line 18 of the sh_gmedals.lua file.
 
 here is an example medal: 
-` [MEDAL_HONOR] = {
+` 
+[MEDAL_HONOR] = {
         name = "Medal Of Honor",
         desc = "The medal of Honor",
         id = 4,
