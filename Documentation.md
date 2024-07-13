@@ -15,3 +15,4 @@ here is an example medal:
         material = Material("allied-star.png"),
         editorMat = "allied-star.png"
     },
+```
