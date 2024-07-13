@@ -1,7 +1,6 @@
 Basic configuration can be found in the `sh_gmedals.lua` file
 
-`
-gMedals.FallBackImage = "achievement.png"
+`gMedals.FallBackImage = "achievement.png" -- the fallback image to use in the editor
 
 gMedals.Config = {
     [CADET_INSIGNIA] = {
@@ -39,14 +38,11 @@ gMedals.Config = {
         material = Material("allied-star.png"),
         editorMat = "allied-star.png"
     },
-}
-`
+}`
 
 here are all the attributes for the configuration:
 
-`
-
-[UNIQUE_ID] = {
+`[UNIQUE_ID] = {
     name = "YOUR_NAME_HERE",
     desc = "Your Description here.",
     material = Material("YOUR_MATERIAL_PATH_HERE"),
