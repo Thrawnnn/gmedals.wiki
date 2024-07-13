@@ -1,6 +1,8 @@
 Basic configuration can be found in the shared file
 
 Here is an example:
+***
+
 
 ` [MEDAL_HONOR] = {
         name = "Medal Of Honor",
