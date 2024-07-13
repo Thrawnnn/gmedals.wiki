@@ -35,3 +35,13 @@ You probably don't want to go searching through the code to look for usable attr
 
 > [!CAUTION]
 > Remember: Equivocate your UNIQUE_ID with a number so that the program can use it! This MUST be a unique number to avoid conflicts!
+
+Here is what you should do for your `UNIQUE_ID` so that it is findable and is able to be used by the script:
+
+```lua
+CADET_INSIGNIA = 1
+SERGEANT_INSIGNIA = 2
+OFFICER_INSIGNIA = 3
+MEDAL_HONOR = 4
+```
+These are the default medals, note how I order them sequentially, this is also useful for priority medals and the `id` attribute!
