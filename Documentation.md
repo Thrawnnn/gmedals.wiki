@@ -32,3 +32,6 @@ You probably don't want to go searching through the code to look for usable attr
     color = Color(255,255,255,255) -- Color Variable for the color that the badge should have
 }
 ```
+
+> [!CAUTION]
+> Remember: Equivocate your UNIQUE_ID with a number so that the program can use it! This MUST be a unique number to avoid conflicts!
