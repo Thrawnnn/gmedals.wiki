@@ -1,4 +1,4 @@
-Basic configuration can be found in the `sh_gmedals.lua` file
+Basic configuration can be found in the shared file
 
 `gMedals.FallBackImage = "achievement.png" -- the fallback image to use in the editor
 
