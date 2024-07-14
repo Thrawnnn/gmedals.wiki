@@ -53,23 +53,27 @@ The way to open the gMedal player editor is a console command, this is the comma
 
 Upon using the command, you will be greeted with this screen -
 
-![20240713110053_1](https://github.com/user-attachments/assets/37484df8-703d-44fd-8532-6b160eafbbe0)
+![20240714151801_1](https://github.com/user-attachments/assets/d7ba7f7a-7b14-496c-b32e-f81cd85cc4fa)
 
 For some users this may be a little tricky to navigate so I will assist you.
 
 In order to select a player to receive/remove a medal click 'choose your target'
 
-![20240713110053_1](https://github.com/user-attachments/assets/8ec3d4ed-3e05-4cfb-9243-643bb1c1720b)
+![20240714151801_1](https://github.com/user-attachments/assets/78ce6028-e2e3-468c-ac14-02899b26ac55)
+
+A Dropdown menu will pop up and you will be able to choose from a list of players as seen here:
+
+![20240714152042_1](https://github.com/user-attachments/assets/63f819af-f359-4948-b806-e908d5166241)
 
 then choose the action you want to perform by pressing the 'Give or Take away?' button
 
-![20240713110053_1](https://github.com/user-attachments/assets/b57febc2-2ab9-44f3-9642-a0a3995425ff)
+![20240714152219_1](https://github.com/user-attachments/assets/b6ef5dad-b9eb-466c-b6a7-64fd64a9b727)
 
 After that you can choose which medal you want to give by using the side bar to the left:
 
-![20240713110053_1](https://github.com/user-attachments/assets/1b994af9-a0e2-4878-97a4-e858ca8f2d9a)
+![20240714152316_1](https://github.com/user-attachments/assets/3ec87398-c677-4632-ae2a-d798bc747408)
 
-and voila, you should have either removed or given a medal to the selected player!
+Click it and voila, you should have either removed or given a medal to the selected player!
 
 > [!WARNING]
 > We need to make a `CanGive()` attribute so that there are custom checks in RP gamemodes! (*cough* PR *cough*)
